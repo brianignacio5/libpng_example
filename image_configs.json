@@ -1,0 +1,50 @@
+[
+  {
+    "name": "libpng image",
+    "typePattern": "png_image",
+    "width": {
+      "type": "string",
+      "isChild": true,
+      "value": "width"
+    },
+    "height": {
+      "type": "string",
+      "isChild": true,
+      "value": "height"
+    },
+    "format": {
+      "type": "string",
+      "isChild": true,
+      "value": "format"
+    },
+    "dataAddress": {
+      "type": "string",
+      "isChild": false,
+      "value": "image_data"
+    },
+    "dataSize": {
+      "type": "string",
+      "isChild": false,
+      "value": "buf_size"
+    },
+    "imageFormats": {
+      "0": "grayscale",
+      "2": "rgb888",
+      "3": "rgb888",
+      "4": "rgba8888",
+      "6": "rgba8888",
+      "256": "grayscale",
+      "512": "rgb888",
+      "513": "grayscale",
+      "768": "rgb888",
+      "1024": "rgba8888",
+      "1025": "grayscale",
+      "1536": "rgba8888",
+      "4096": "grayscale",
+      "4608": "rgb888",
+      "4864": "rgb888",
+      "5120": "rgba8888",
+      "5632": "rgba8888"
+    }
+  }
+]
